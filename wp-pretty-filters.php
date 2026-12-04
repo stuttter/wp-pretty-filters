@@ -5,7 +5,7 @@
  * Plugin URI:        https://wordpress.org/plugins/wp-pretty-filters/
  * Author:            John James Jacoby
  * Author URI:        https://jjj.blog
- * Version:           2.0.1
+ * Version:           2.0.2
  * Requires at least: 6.4
  * Requires PHP:      7.4
  * Description:       Makes post filters match Media & Attachments

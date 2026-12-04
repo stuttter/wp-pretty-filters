@@ -4,7 +4,7 @@ Tags: jquery, filter, select, filters
 Requires at least: 6.4
 Requires PHP: 7.4
 Tested up to: 7.2
-Stable tag: 2.0.1
+Stable tag: 2.0.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=9Q4F4EL5YJ62J
@@ -61,6 +61,9 @@ The WordPress support forums: https://wordpress.org/support/plugin/wp-pretty-fil
 https://github.com/stuttter/wp-pretty-filters/
 
 == Changelog ==
+
+= 2.0.2 - 2026/12/04 =
+* Declare compatibility with WordPress 7.2.
 
 = 2.0.1 - 2026/10/15 =
 * Align filter and search controls across list tables and the Media Library.
